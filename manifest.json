@@ -1,0 +1,14 @@
+{
+  "name": "PSE 6ta",
+  "short_name": "PSE 6ta",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef6fa",
+  "theme_color": "#0a4a66",
+  "icons": [
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-android.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
